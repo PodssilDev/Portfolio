@@ -44,7 +44,7 @@ export const Profile = () => {
                         <div className = "space-y-4">
                             <h1 className ="text-5xl md:text-6xl lg:7xl font-bold leading-tight animate-fade-in animation-delay-200">👋 Greetings, I'm John<br /> <span className ="text-primary glow-text">(PodssilDev)</span></h1>
                             <p className = "text-lg text-muted-foreground max-w-lg animate-fade-in animation-delay-800">
-                                I'm a Computer Science Engineer from Chile. I'm very interested in the field of Cybersecurity and secure software development. Open to opportunities in DevSecOps and Cybersecurity both natively and remotely.</p>
+                                I'm a Computer Science Engineer from Chile. I'm very interested in the field of Cybersecurity and secure software development. Open to opportunities in DevSecOps and Cybersecurity both natively and international (remotely).</p>
                         </div>
                         <div className ="flex flex-wrap gap-4 animated-fade-in-300">
                             <Button size = "lg">Contact Me <ArrowRight className ="w-5 h-5"/></Button>
