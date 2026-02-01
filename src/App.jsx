@@ -3,7 +3,6 @@ import {Profile} from "@/sections/Profile";
 import {About} from "@/sections/About";
 import {Experience} from "@/sections/Experience";
 import {Projects} from "@/sections/Projects";
-import {Certifications} from "@/sections/Certifications";
 import {Contact} from "@/sections/Contact";
 
 function App() {
@@ -15,7 +14,6 @@ function App() {
                 <About />
                 <Experience />
                 <Projects />
-                <Certifications />
                 <Contact />
             </main>
         </div>
