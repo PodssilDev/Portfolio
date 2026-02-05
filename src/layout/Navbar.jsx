@@ -2,6 +2,7 @@ import {Button} from "@/components/Button";
 import {Menu, X} from "lucide-react";
 import {useEffect, useState} from "react";
 
+
 const links = [
     {href: "#about", label: "About" },
     {href: "#projects", label: "Projects" },
@@ -36,7 +37,7 @@ export const Navbar = () => {
                     </div>
                 </div>
                 <div className = "hidden md:block">
-                    <Button size = "sm">Contact Me</Button>
+                    <a href = "#contact"><Button size = "sm" className = "cursor-pointer">Contact Me</Button></a>
                 </div>
                 <button className = "md:hidden p-2 text-foreground cursor-pointer" onClick = {() => setMenuOpen((prev) => !prev)}>
                     {menuOpen ? <X size = {24}/> : <Menu size = {24}/>}

@@ -4,6 +4,7 @@ import {About} from "@/sections/About";
 import {Experience} from "@/sections/Experience";
 import {Projects} from "@/sections/Projects";
 import {Contact} from "@/sections/Contact";
+import { Footer } from "./layout/Footer";
 
 function App() {
     return (
@@ -12,10 +13,11 @@ function App() {
             <main>
                 <Profile />
                 <About />
-                <Experience />
                 <Projects />
+                <Experience />
                 <Contact />
             </main>
+            <Footer/>
         </div>
     )
 }

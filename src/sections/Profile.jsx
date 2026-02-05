@@ -2,6 +2,7 @@ import { Button } from "@/components/Button"
 import {ArrowRight, Download, Github, Linkedin} from "lucide-react";
 import { AnimatedBorderButton } from "@/components/AnimatedBorderButton";
 
+
 const programmingLanguages = [
     "python.svg",
     "HTML.svg",
@@ -17,6 +18,8 @@ const programmingLanguages = [
     "linux.svg",
     "github.svg",
     "kali.png",
+    "sonarqube.svg",
+    "ZAP.png"
 ];
 
 
@@ -40,15 +43,14 @@ export const Profile = () => {
                             <span className = "w-2 h-2 bg-primary rounded-full animate-pulse" />DevSecOps & Cybersecurity Enthusiast
                             </span>
                         </div>
-                        {/* Dont forget: This Should be centered!!!! */}
                         <div className = "space-y-4">
                             <h1 className ="text-5xl md:text-6xl lg:7xl font-bold leading-tight animate-fade-in animation-delay-200">👋 Greetings, I'm John<br /> <span className ="text-primary glow-text">(PodssilDev)</span></h1>
                             <p className = "text-lg text-muted-foreground max-w-lg animate-fade-in animation-delay-800">
                                 I'm a Computer Science Engineer from Chile. I'm very interested in the field of Cybersecurity and secure software development. Open to opportunities in DevSecOps and Cybersecurity both natively and international (remotely).</p>
                         </div>
                         <div className ="flex flex-wrap gap-4 animated-fade-in-300">
-                            <Button size = "lg">Contact Me <ArrowRight className ="w-5 h-5"/></Button>
-                            <AnimatedBorderButton>  <Download className="w-5 h-5" /> Download CV</AnimatedBorderButton>
+                            <a href = "#contact"><Button className = "cursor-pointer" size = "lg">Contact Me <ArrowRight className ="w-5 h-5"/></Button></a>
+                            <a href = "CV John Serrano.pdf" download><AnimatedBorderButton className = "cursor-pointer">  <Download className="w-5 h-5" /> Download CV</AnimatedBorderButton></a>
                         </div>
                         <div className = "flex items-center gap-4 animate-fade-in animation-delay-400">
                             <span className = "text-sm text-muted-foreground">Follow me on:</span>
